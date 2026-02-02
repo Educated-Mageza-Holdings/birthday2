@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Heart Bubbles Background -->
+    <div class="hearts-container">
+        <div class="heart-bubble" style="--delay: 0s; --duration: 15s; --left: 10%; --img: url('WhatsApp Image 2026-02-01 at 08.51.10.jpeg');"></div>
+        <div class="heart-bubble" style="--delay: 2s; --duration: 18s; --left: 25%; --img: url('WhatsApp Image 2026-02-01 at 08.51.10 (1).jpeg');"></div>
+        <div class="heart-bubble" style="--delay: 4s; --duration: 20s; --left: 40%; --img: url('WhatsApp Image 2026-02-01 at 08.51.23.jpeg');"></div>
+        <div class="heart-bubble" style="--delay: 1s; --duration: 16s; --left: 60%; --img: url('WhatsApp Image 2026-02-01 at 08.51.23 (1).jpeg');"></div>
+        <div class="heart-bubble" style="--delay: 3s; --duration: 19s; --left: 75%; --img: url('WhatsApp Image 2026-02-01 at 08.51.23 (2).jpeg');"></div>
+        <div class="heart-bubble" style="--delay: 5s; --duration: 17s; --left: 90%; --img: url('WhatsApp Image 2026-02-01 at 08.51.24.jpeg');"></div>
+        <div class="heart-bubble" style="--delay: 6s; --duration: 21s; --left: 15%; --img: url('WhatsApp Image 2026-02-01 at 08.51.24 (1).jpeg');"></div>
+    </div>
+
+    <!-- Page 1: Birthday Message -->
+    <section id="page1" class="page active">
+        <div class="container">
+            <h1 class="headline">Happy Birthday, my love ❤️</h1>
+            <div class="message">
+                <p>I'm so glad you love your gift.<br>
+                Sadly… it came way earlier than expected.</p>
+
+                <p>As much as I wish this moment could last forever, this is the end of the road for now — until I see you on Friday 😌</p>
+
+                <p>And trust me… the wait will be worth it.</p>
+            </div>
+            <button class="btn" onclick="goToPage(2)">Tell Me What's Next 💕</button>
+        </div>
+    </section>
+
+    <!-- Page 2: The Birthday Weekend Plan -->
+    <section id="page2" class="page">
+        <div class="container">
+            <h1 class="headline">Our Birthday Weekend ✨</h1>
+            <p class="subtext">We're splitting it into two beautiful days… just us.</p>
+
+            <div class="day-section">
+                <h2 class="day-title">📅 Day One — Saturday — Slow & Intentional</h2>
+
+                <div class="plan-block">
+                    <h3>Breakfast Plan</h3>
+                    <p>"Saturday morning starts at home.<br>
+                    I cook breakfast… and many more moments follow naturally 😌<br>
+                    No rush, no noise — just us easing into the day."</p>
+                </div>
+
+                <div class="plan-block">
+                    <h3>Dinner Plan</h3>
+                    <p>"Later, we step out for dinner — dressed well, feeling good, and celebrating you."</p>
+                </div>
+            </div>
+
+            <button class="btn" onclick="goToPage(3)">What Are We Wearing? 👗</button>
+        </div>
+    </section>
+
+    <!-- Page 3: Saturday Dinner Outfit Selection -->
+    <section id="page3" class="page">
+        <div class="container">
+            <h1 class="headline">Saturday Breakfast Theme 🤍</h1>
+            <div class="theme-section">
+                <p class="theme-text">We're keeping it soft, clean, and natural…</p>
+                <p class="theme-rule">NUDE 🤎</p>
+                <p class="theme-note">(Not gowns — just nude tones.)</p>
+            </div>
+
+            <!-- Dinner Outfit Poll -->
+            <div class="poll-section">
+                <h2 class="section-title">Now help me decide… what are we wearing for Saturday dinner?</h2>
+
+                <div class="outfit-options">
+                    <div class="outfit-card" onclick="selectOutfit(this, 'White & Olive')">
+                        <span class="outfit-emoji">🤍🌿</span>
+                        <span class="outfit-name">White & Olive</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectOutfit(this, 'All Olive')">
+                        <span class="outfit-emoji">🌿</span>
+                        <span class="outfit-name">All Olive</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectOutfit(this, 'White & Khaki / Beige')">
+                        <span class="outfit-emoji">🤍🟤</span>
+                        <span class="outfit-name">White & Khaki / Beige</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectOutfit(this, 'All Khaki / Beige')">
+                        <span class="outfit-emoji">🟤</span>
+                        <span class="outfit-name">All Khaki / Beige</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectOutfit(this, 'White & Black')">
+                        <span class="outfit-emoji">🤍🖤</span>
+                        <span class="outfit-name">White & Black</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectOutfit(this, 'All Black')">
+                        <span class="outfit-emoji">🖤</span>
+                        <span class="outfit-name">All Black</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectOutfit(this, 'All White')">
+                        <span class="outfit-emoji">🤍</span>
+                        <span class="outfit-name">All White</span>
+                    </div>
+                </div>
+
+                <div id="outfitConfirmation" class="confirmation hidden">
+                    <p>Perfect choice 😌<br>I already see the vision.</p>
+                </div>
+
+                <button id="continueBtn" class="btn hidden" onclick="goToPage(4)">Show Me Day Two →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: Day 2 - Sunday Picnic -->
+    <section id="page4" class="page">
+        <div class="container">
+            <h1 class="headline">Day Two — Sunday — Fresh Air & Soft Love 🌿</h1>
+            <div class="message">
+                <p>Yes yes… I know we spoke about a picnic 😌<br>
+                That's our second day.</p>
+
+                <p>I'm still searching for the perfect spot — but don't worry.<br>
+                I've got us.</p>
+
+                <p class="reassurance">All you need to do is show up ✨</p>
+            </div>
+
+            <!-- Picnic Preferences -->
+            <div class="poll-section">
+                <h2 class="section-title">What should I bring for our picnic? 🧺</h2>
+
+                <div class="outfit-options">
+                    <div class="outfit-card" onclick="selectPicnicItem(this, 'Fresh Fruits & Cheese')">
+                        <span class="outfit-emoji">🍓🧀</span>
+                        <span class="outfit-name">Fresh Fruits & Cheese</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectPicnicItem(this, 'Sandwiches & Snacks')">
+                        <span class="outfit-emoji">🥪🍿</span>
+                        <span class="outfit-name">Sandwiches & Snacks</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectPicnicItem(this, 'Sweet Treats & Desserts')">
+                        <span class="outfit-emoji">🍰🍫</span>
+                        <span class="outfit-name">Sweet Treats & Desserts</span>
+                    </div>
+
+                    <div class="outfit-card" onclick="selectPicnicItem(this, 'Everything Mixed')">
+                        <span class="outfit-emoji">🍽️✨</span>
+                        <span class="outfit-name">Everything Mixed</span>
+                    </div>
+                </div>
+
+                <div id="picnicConfirmation" class="confirmation hidden">
+                    <p>Noted! I'll make sure we have that 😌</p>
+                </div>
+
+                <button id="submitBtn" class="btn hidden" onclick="submitChoices()">Lock It All In ✨</button>
+            </div>
+
+            <footer class="footer">
+                Planned with love. Just for you ❤️
+            </footer>
+        </div>
+    </section>
+
+    <!-- Page 5: Confirmation Page -->
+    <section id="page5" class="page">
+        <div class="container confirmation-page">
+            <div class="send-image-container">
+                <img src="send.jpeg" alt="Message Sent" class="send-image">
+            </div>
+            <div class="final-message">
+                <h1 class="headline">We've Received Your Choices! ✨</h1>
+                <p>Can't wait to celebrate with you 💕</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
